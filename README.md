@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`offensive/revenant`](https://github.com/Unskilled0ne/offensive/tree/main/revenant) with its full history. This repository is archived.
+
 # revenant
 
 **An Active Directory misconfiguration gauntlet that proves its findings against a real directory.**
